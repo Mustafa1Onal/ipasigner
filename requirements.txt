@@ -1,0 +1,11 @@
+# IPA Signer için gereksinimler
+# Bu proje standart Python kütüphanelerini kullanır
+# Ekstra kurulum gerekmez
+
+# Python 3.6+ gereklidir
+# Standart kütüphaneler:
+# - zipfile
+# - plistlib  
+# - shutil
+# - pathlib
+# - argparse
